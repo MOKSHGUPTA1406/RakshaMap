@@ -1,0 +1,302 @@
+[
+  {
+    "state": "Maharashtra",
+    "district": "Mumbai Commr.",
+    "safety_score": 86.0,
+    "cluster": "SAFE",
+    "crime_index": 171149.28,
+    "data_points": 9,
+    "lat": 19.076,
+    "lng": 72.878
+  },
+  {
+    "state": "Maharashtra",
+    "district": "Mumbai",
+    "safety_score": 88.0,
+    "cluster": "SAFE",
+    "crime_index": 147613.6,
+    "data_points": 5,
+    "lat": 19.076,
+    "lng": 72.878
+  },
+  {
+    "state": "Karnataka",
+    "district": "Bengaluru City",
+    "safety_score": 88.1,
+    "cluster": "SAFE",
+    "crime_index": 150369.5,
+    "data_points": 1,
+    "lat": 12.972,
+    "lng": 77.594
+  },
+  {
+    "state": "Andhra Pradesh",
+    "district": "Hyderabad City",
+    "safety_score": 92.1,
+    "cluster": "SAFE",
+    "crime_index": 92154.88,
+    "data_points": 13,
+    "lat": 17.385,
+    "lng": 78.487
+  },
+  {
+    "state": "Rajasthan",
+    "district": "Jaipur",
+    "safety_score": 93.6,
+    "cluster": "SAFE",
+    "crime_index": 79236.9,
+    "data_points": 5,
+    "lat": 26.912,
+    "lng": 75.787
+  },
+  {
+    "state": "Gujarat",
+    "district": "Ahmedabad Commr.",
+    "safety_score": 93.7,
+    "cluster": "SAFE",
+    "crime_index": 74191.19,
+    "data_points": 13,
+    "lat": 23.022,
+    "lng": 72.571
+  },
+  {
+    "state": "Madhya Pradesh",
+    "district": "Indore",
+    "safety_score": 93.9,
+    "cluster": "SAFE",
+    "crime_index": 68986.0,
+    "data_points": 14,
+    "lat": 22.719,
+    "lng": 75.857
+  },
+  {
+    "state": "Maharashtra",
+    "district": "Pune Commr.",
+    "safety_score": 94.3,
+    "cluster": "SAFE",
+    "crime_index": 67398.14,
+    "data_points": 14,
+    "lat": 18.52,
+    "lng": 73.856
+  },
+  {
+    "state": "West Bengal",
+    "district": "Kolkata",
+    "safety_score": 94.3,
+    "cluster": "SAFE",
+    "crime_index": 60358.14,
+    "data_points": 14,
+    "lat": 22.572,
+    "lng": 88.363
+  },
+  {
+    "state": "Telangana",
+    "district": "Hyderabad City",
+    "safety_score": 94.7,
+    "cluster": "SAFE",
+    "crime_index": 67064.5,
+    "data_points": 1,
+    "lat": 17.385,
+    "lng": 78.487
+  },
+  {
+    "state": "Bihar",
+    "district": "Patna",
+    "safety_score": 95.2,
+    "cluster": "SAFE",
+    "crime_index": 53805.64,
+    "data_points": 14,
+    "lat": 17.686,
+    "lng": 83.218
+  },
+  {
+    "state": "Delhi Ut",
+    "district": "South",
+    "safety_score": 95.3,
+    "cluster": "SAFE",
+    "crime_index": 43624.0,
+    "data_points": 14,
+    "lat": 28.5,
+    "lng": 77.2
+  },
+  {
+    "state": "Maharashtra",
+    "district": "Thane Commr.",
+    "safety_score": 95.4,
+    "cluster": "SAFE",
+    "crime_index": 51675.68,
+    "data_points": 14,
+    "lat": 19.218,
+    "lng": 72.978
+  },
+  {
+    "state": "Delhi Ut",
+    "district": "East",
+    "safety_score": 95.5,
+    "cluster": "SAFE",
+    "crime_index": 38574.04,
+    "data_points": 14,
+    "lat": 17.0,
+    "lng": 82.0
+  },
+  {
+    "state": "Delhi Ut",
+    "district": "West",
+    "safety_score": 95.5,
+    "cluster": "SAFE",
+    "crime_index": 37968.93,
+    "data_points": 14,
+    "lat": 16.917,
+    "lng": 81.333
+  },
+  {
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "safety_score": 95.8,
+    "cluster": "SAFE",
+    "crime_index": 46881.18,
+    "data_points": 14,
+    "lat": 13.083,
+    "lng": 80.27
+  },
+  {
+    "state": "Uttar Pradesh",
+    "district": "Lucknow",
+    "safety_score": 95.8,
+    "cluster": "SAFE",
+    "crime_index": 48335.82,
+    "data_points": 14,
+    "lat": 26.846,
+    "lng": 80.946
+  },
+  {
+    "state": "Madhya Pradesh",
+    "district": "Bhopal",
+    "safety_score": 96.1,
+    "cluster": "SAFE",
+    "crime_index": 44599.04,
+    "data_points": 14,
+    "lat": 23.259,
+    "lng": 77.412
+  },
+  {
+    "state": "Uttar Pradesh",
+    "district": "Agra",
+    "safety_score": 96.2,
+    "cluster": "SAFE",
+    "crime_index": 40676.75,
+    "data_points": 14,
+    "lat": 27.177,
+    "lng": 78.008
+  },
+  {
+    "state": "Maharashtra",
+    "district": "Nagpur Commr.",
+    "safety_score": 96.4,
+    "cluster": "SAFE",
+    "crime_index": 42645.25,
+    "data_points": 14,
+    "lat": 21.145,
+    "lng": 79.088
+  },
+  {
+    "state": "Andhra Pradesh",
+    "district": "Karimnagar",
+    "safety_score": 96.5,
+    "cluster": "SAFE",
+    "crime_index": 42351.15,
+    "data_points": 13,
+    "lat": 18.438,
+    "lng": 79.129
+  },
+  {
+    "state": "Madhya Pradesh",
+    "district": "Jabalpur",
+    "safety_score": 96.5,
+    "cluster": "SAFE",
+    "crime_index": 40886.14,
+    "data_points": 14,
+    "lat": 23.181,
+    "lng": 79.987
+  },
+  {
+    "state": "Andhra Pradesh",
+    "district": "West Godavari",
+    "safety_score": 96.6,
+    "cluster": "SAFE",
+    "crime_index": 40121.43,
+    "data_points": 14,
+    "lat": 16.917,
+    "lng": 81.333
+  },
+  {
+    "state": "Gujarat",
+    "district": "Ahmedabad City",
+    "safety_score": 96.6,
+    "cluster": "SAFE",
+    "crime_index": 43092.0,
+    "data_points": 1,
+    "lat": 23.022,
+    "lng": 72.571
+  },
+  {
+    "state": "Andhra Pradesh",
+    "district": "East Godavari",
+    "safety_score": 96.7,
+    "cluster": "SAFE",
+    "crime_index": 39443.79,
+    "data_points": 14,
+    "lat": 17.0,
+    "lng": 82.0
+  },
+  {
+    "state": "Delhi Ut",
+    "district": "North West",
+    "safety_score": 96.7,
+    "cluster": "SAFE",
+    "crime_index": 40212.75,
+    "data_points": 4,
+    "lat": 28.7,
+    "lng": 77.1
+  },
+  {
+    "state": "Haryana",
+    "district": "Gurgaon",
+    "safety_score": 96.7,
+    "cluster": "SAFE",
+    "crime_index": 33309.54,
+    "data_points": 14,
+    "lat": 28.459,
+    "lng": 77.026
+  },
+  {
+    "state": "Madhya Pradesh",
+    "district": "Gwalior",
+    "safety_score": 96.7,
+    "cluster": "SAFE",
+    "crime_index": 38773.0,
+    "data_points": 14,
+    "lat": 26.218,
+    "lng": 78.182
+  },
+  {
+    "state": "Maharashtra",
+    "district": "Pune Rural",
+    "safety_score": 96.7,
+    "cluster": "SAFE",
+    "crime_index": 35808.11,
+    "data_points": 14,
+    "lat": 18.52,
+    "lng": 73.856
+  },
+  {
+    "state": "Uttar Pradesh",
+    "district": "Meerut",
+    "safety_score": 96.7,
+    "cluster": "SAFE",
+    "crime_index": 33682.29,
+    "data_points": 14,
+    "lat": 28.98,
+    "lng": 77.706
+  }
+]

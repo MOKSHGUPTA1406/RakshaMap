@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Raksha Map — Safety Intelligence Platform</title>
+    <meta name="description" content="Real-time community safety map with ML-powered crime predictions, incident reporting, and safe routing." />
+
+    <!-- Leaflet CSS (for in-app map) -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <!-- Leaflet JS (loaded before app so window.L is available) -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <!-- Leaflet Heatmap plugin -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.heat/0.2.0/leaflet-heat.js"></script>
+
+    <style>
+      html, body { height: 100%; margin: 0; overflow: hidden; }
+      #root { height: 100%; }
+      /* Fix Leaflet z-index inside React component */
+      .leaflet-container { z-index: 0 !important; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raksha Map — Safety Intelligence Dashboard</title>
+  <meta name="description" content="Real-time community safety map. Report incidents, view heatmaps, and stay alert with Raksha Map." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Leaflet -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <!-- Leaflet Heatmap -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.heat/0.2.0/leaflet-heat.js"></script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="header-left">
+      <div class="brand">
+        <span class="brand-shield">🛡️</span>
+        <div>
+          <div class="brand-name">Raksha Map</div>
+          <div class="brand-tagline">Safety Intelligence Dashboard</div>
+        </div>
+      </div>
+      <div class="live-badge">
+        <span class="live-dot"></span>
+        LIVE
+      </div>
+    </div>
+    <div class="header-right">
+      <div class="stat-card" id="stat-incidents">
+        <div class="stat-number" id="count-incidents">—</div>
+        <div class="stat-label">Incidents</div>
+      </div>
+      <div class="stat-card danger" id="stat-alerts">
+        <div class="stat-number" id="count-alerts">—</div>
+        <div class="stat-label">SOS Alerts</div>
+      </div>
+      <button class="icon-btn" id="toggle-sidebar-btn" title="Toggle Sidebar">☰</button>
+    </div>
+  </header>
+
+  <!-- LAYOUT -->
+  <div class="layout" id="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+      <!-- Search location -->
+      <div class="sidebar-section">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input id="search-input" type="text" placeholder="Search location…" class="search-input" />
+        </div>
+      </div>
+
+      <!-- Type Filters -->
+      <div class="sidebar-section">
+        <h3 class="section-title">Filter by Type</h3>
+        <div class="filter-pills" id="filter-pills">
+          <button class="filter-pill active" data-type="all">All</button>
+        </div>
+      </div>
+
+      <!-- Incidents List -->
+      <div class="sidebar-section incidents-section">
+        <div class="section-header">
+          <h3 class="section-title">Recent Incidents</h3>
+          <button class="refresh-btn" id="refresh-btn" title="Refresh">↻</button>
+        </div>
+        <div class="incident-list" id="incident-list">
+          <div class="loading-state">
+            <div class="spinner"></div>
+            <span>Loading incidents…</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Report Button -->
+      <div class="sidebar-footer">
+        <button class="report-btn" id="report-btn">
+          <span>📍</span> Report Incident
+        </button>
+      </div>
+    </aside>
+
+    <!-- MAP CONTAINER -->
+    <div class="map-wrapper">
+      <div id="map"></div>
+
+      <!-- Map Controls -->
+      <div class="map-controls">
+        <button class="map-ctrl-btn" id="locate-btn" title="Go to my location">📍</button>
+        <button class="map-ctrl-btn" id="heatmap-btn" title="Toggle Heatmap">🌡️</button>
+      </div>
+
+      <!-- Legend -->
+      <div class="legend" id="legend">
+        <div class="legend-title">Incident Types</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SOS FLOATING BUTTON -->
+  <button class="sos-fab" id="sos-btn" title="Send Emergency SOS">
+    <span class="sos-label">SOS</span>
+  </button>
+
+  <!-- REPORT MODAL -->
+  <div class="modal-overlay" id="report-modal" style="display:none;">
+    <div class="modal" role="dialog" aria-modal="true" aria-label="Report Incident">
+      <button class="modal-close" id="close-report-btn">✕</button>
+      <h2 class="modal-title">📍 Report Incident</h2>
+      <p class="modal-subtitle">Help your community by reporting what you observe.</p>
+
+      <div class="form-group">
+        <label class="form-label">Incident Type *</label>
+        <div class="type-grid" id="modal-type-grid"></div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Description *</label>
+        <textarea
+          id="modal-desc"
+          class="form-textarea"
+          placeholder="Describe the incident — include details, severity, time…"
+          rows="4"
+        ></textarea>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Location</label>
+        <div class="location-card" id="modal-location">
+          <span class="location-icon">📡</span>
+          <span id="modal-location-text">Detecting your location…</span>
+        </div>
+        <p class="form-hint">Or click anywhere on the map before opening this form to pin a location.</p>
+      </div>
+
+      <button class="submit-btn" id="submit-report-btn">Submit Report</button>
+    </div>
+  </div>
+
+  <!-- SOS MODAL -->
+  <div class="modal-overlay" id="sos-modal" style="display:none;">
+    <div class="modal sos-modal-inner" role="dialog" aria-modal="true" aria-label="Send SOS">
+      <button class="modal-close" id="close-sos-btn">✕</button>
+      <div class="sos-icon-big">🚨</div>
+      <h2 class="modal-title">Send Emergency Alert?</h2>
+      <p class="modal-subtitle">
+        Your real-time GPS location will be broadcast as an emergency SOS alert.
+      </p>
+      <button class="sos-confirm-btn" id="confirm-sos-btn">Send SOS Now</button>
+      <button class="cancel-btn" id="cancel-sos-btn">Cancel</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

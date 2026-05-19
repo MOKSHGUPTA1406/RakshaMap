@@ -1,0 +1,1786 @@
+[
+  {
+    "lat": 28.7,
+    "lng": 77.1,
+    "score": 100.0,
+    "district": "North",
+    "state": "A & N Islands",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 28.5,
+    "lng": 77.2,
+    "score": 99.9,
+    "district": "South",
+    "state": "A & N Islands",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 28.7,
+    "lng": 77.1,
+    "score": 100.0,
+    "district": "North",
+    "state": "A&N Islands",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 28.5,
+    "lng": 77.2,
+    "score": 99.9,
+    "district": "South",
+    "state": "A&N Islands",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 19.664,
+    "lng": 78.532,
+    "score": 97.9,
+    "district": "Adilabad",
+    "state": "Andhra Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 14.683,
+    "lng": 77.601,
+    "score": 97.7,
+    "district": "Anantapur",
+    "state": "Andhra Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 13.217,
+    "lng": 79.1,
+    "score": 97.5,
+    "district": "Chittoor",
+    "state": "Andhra Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 17.0,
+    "lng": 82.0,
+    "score": 96.7,
+    "district": "East Godavari",
+    "state": "Andhra Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 16.307,
+    "lng": 80.435,
+    "score": 96.8,
+    "district": "Guntur",
+    "state": "Andhra Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 16.307,
+    "lng": 80.435,
+    "score": 98.2,
+    "district": "Guntur Urban",
+    "state": "Andhra Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 17.385,
+    "lng": 78.487,
+    "score": 92.1,
+    "district": "Hyderabad City",
+    "state": "Andhra Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 18.438,
+    "lng": 79.129,
+    "score": 96.5,
+    "district": "Karimnagar",
+    "state": "Andhra Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 17.247,
+    "lng": 80.15,
+    "score": 97.3,
+    "district": "Khammam",
+    "state": "Andhra Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 16.61,
+    "lng": 80.52,
+    "score": 97.4,
+    "district": "Krishna",
+    "state": "Andhra Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 15.828,
+    "lng": 78.037,
+    "score": 97.4,
+    "district": "Kurnool",
+    "state": "Andhra Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 18.044,
+    "lng": 78.263,
+    "score": 97.5,
+    "district": "Medak",
+    "state": "Andhra Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 17.058,
+    "lng": 79.267,
+    "score": 97.0,
+    "district": "Nalgonda",
+    "state": "Andhra Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 14.442,
+    "lng": 79.986,
+    "score": 97.3,
+    "district": "Nellore",
+    "state": "Andhra Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 18.672,
+    "lng": 78.094,
+    "score": 97.5,
+    "district": "Nizamabad",
+    "state": "Andhra Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 17.36,
+    "lng": 78.488,
+    "score": 97.7,
+    "district": "Ranga Reddy",
+    "state": "Andhra Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 18.298,
+    "lng": 83.898,
+    "score": 98.7,
+    "district": "Srikakulam",
+    "state": "Andhra Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 17.686,
+    "lng": 83.218,
+    "score": 97.9,
+    "district": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 18.117,
+    "lng": 83.397,
+    "score": 98.8,
+    "district": "Vizianagaram",
+    "state": "Andhra Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 17.977,
+    "lng": 79.6,
+    "score": 97.6,
+    "district": "Warangal",
+    "state": "Andhra Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 17.977,
+    "lng": 79.6,
+    "score": 98.6,
+    "district": "Warangal Urban",
+    "state": "Andhra Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 16.917,
+    "lng": 81.333,
+    "score": 96.6,
+    "district": "West Godavari",
+    "state": "Andhra Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 26.144,
+    "lng": 91.737,
+    "score": 97.0,
+    "district": "Guwahati City",
+    "state": "Assam",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 26.144,
+    "lng": 91.737,
+    "score": 99.0,
+    "district": "Kamrup",
+    "state": "Assam",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 19.877,
+    "lng": 75.343,
+    "score": 98.8,
+    "district": "Aurangabad",
+    "state": "Bihar",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 24.797,
+    "lng": 85.012,
+    "score": 98.1,
+    "district": "Gaya",
+    "state": "Bihar",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 29.154,
+    "lng": 75.722,
+    "score": 99.5,
+    "district": "Lakhisarai",
+    "state": "Bihar",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 26.119,
+    "lng": 85.391,
+    "score": 97.2,
+    "district": "Muzaffarpur",
+    "state": "Bihar",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 26.119,
+    "lng": 85.391,
+    "score": 99.8,
+    "district": "Muzaffarpur Railway",
+    "state": "Bihar",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 26.119,
+    "lng": 85.391,
+    "score": 99.7,
+    "district": "Muzaffarpur Rly.",
+    "state": "Bihar",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 17.686,
+    "lng": 83.218,
+    "score": 95.2,
+    "district": "Patna",
+    "state": "Bihar",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 25.594,
+    "lng": 85.138,
+    "score": 99.5,
+    "district": "Patna Railway",
+    "state": "Bihar",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 25.594,
+    "lng": 85.138,
+    "score": 99.5,
+    "district": "Patna Rly.",
+    "state": "Bihar",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 22.087,
+    "lng": 82.148,
+    "score": 97.9,
+    "district": "Bilaspur",
+    "state": "Chhattisgarh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 21.19,
+    "lng": 81.283,
+    "score": 98.0,
+    "district": "Durg",
+    "state": "Chhattisgarh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 21.251,
+    "lng": 81.63,
+    "score": 99.8,
+    "district": "G. R. P. Raipur",
+    "state": "Chhattisgarh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 21.251,
+    "lng": 81.63,
+    "score": 99.8,
+    "district": "Grp Raipur",
+    "state": "Chhattisgarh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 21.251,
+    "lng": 81.63,
+    "score": 96.8,
+    "district": "Raipur",
+    "state": "Chhattisgarh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 17.0,
+    "lng": 82.0,
+    "score": 95.5,
+    "district": "East",
+    "state": "Delhi Ut",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 28.613,
+    "lng": 77.209,
+    "score": 99.2,
+    "district": "New Delhi",
+    "state": "Delhi Ut",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 28.7,
+    "lng": 77.1,
+    "score": 98.0,
+    "district": "North",
+    "state": "Delhi Ut",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 28.7,
+    "lng": 77.1,
+    "score": 96.7,
+    "district": "North West",
+    "state": "Delhi Ut",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 28.5,
+    "lng": 77.2,
+    "score": 95.3,
+    "district": "South",
+    "state": "Delhi Ut",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 16.917,
+    "lng": 81.333,
+    "score": 95.5,
+    "district": "West",
+    "state": "Delhi Ut",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 23.022,
+    "lng": 72.571,
+    "score": 96.6,
+    "district": "Ahmedabad City",
+    "state": "Gujarat",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 23.022,
+    "lng": 72.571,
+    "score": 93.7,
+    "district": "Ahmedabad Commr.",
+    "state": "Gujarat",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 23.022,
+    "lng": 72.571,
+    "score": 99.1,
+    "district": "Ahmedabad Rural",
+    "state": "Gujarat",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 22.303,
+    "lng": 70.802,
+    "score": 98.8,
+    "district": "Rajkot City",
+    "state": "Gujarat",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 22.303,
+    "lng": 70.802,
+    "score": 98.4,
+    "district": "Rajkot Commr.",
+    "state": "Gujarat",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 22.303,
+    "lng": 70.802,
+    "score": 98.9,
+    "district": "Rajkot Rural",
+    "state": "Gujarat",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 21.17,
+    "lng": 72.831,
+    "score": 98.0,
+    "district": "Surat City",
+    "state": "Gujarat",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 21.17,
+    "lng": 72.831,
+    "score": 97.0,
+    "district": "Surat Commr.",
+    "state": "Gujarat",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 21.17,
+    "lng": 72.831,
+    "score": 99.2,
+    "district": "Surat Rural",
+    "state": "Gujarat",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 22.307,
+    "lng": 73.181,
+    "score": 98.4,
+    "district": "Vadodara City",
+    "state": "Gujarat",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 22.307,
+    "lng": 73.181,
+    "score": 98.1,
+    "district": "Vadodara Commr.",
+    "state": "Gujarat",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 22.307,
+    "lng": 73.181,
+    "score": 99.2,
+    "district": "Vadodara Rural",
+    "state": "Gujarat",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 23.022,
+    "lng": 72.571,
+    "score": 99.8,
+    "district": "W.Rly  Ahmedabad",
+    "state": "Gujarat",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 23.022,
+    "lng": 72.571,
+    "score": 99.8,
+    "district": "W.Rly Ahmedabad",
+    "state": "Gujarat",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 22.307,
+    "lng": 73.181,
+    "score": 99.7,
+    "district": "W.Rly Vadodara",
+    "state": "Gujarat",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 30.376,
+    "lng": 76.776,
+    "score": 99.1,
+    "district": "Ambala",
+    "state": "Haryana",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 30.376,
+    "lng": 76.776,
+    "score": 99.6,
+    "district": "Ambala (Rural)",
+    "state": "Haryana",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 30.376,
+    "lng": 76.776,
+    "score": 99.2,
+    "district": "Ambala (Urban)",
+    "state": "Haryana",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 30.376,
+    "lng": 76.776,
+    "score": 99.6,
+    "district": "Ambala Rural",
+    "state": "Haryana",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 30.376,
+    "lng": 76.776,
+    "score": 99.1,
+    "district": "Ambala Urban",
+    "state": "Haryana",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 28.408,
+    "lng": 77.313,
+    "score": 97.8,
+    "district": "Faridabad",
+    "state": "Haryana",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 28.459,
+    "lng": 77.026,
+    "score": 96.7,
+    "district": "Gurgaon",
+    "state": "Haryana",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 22.087,
+    "lng": 82.148,
+    "score": 99.7,
+    "district": "Bilaspur",
+    "state": "Himachal Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 31.104,
+    "lng": 77.173,
+    "score": 99.5,
+    "district": "Shimla",
+    "state": "Himachal Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 32.733,
+    "lng": 74.872,
+    "score": 100.0,
+    "district": "Crime Jammu",
+    "state": "Jammu & Kashmir",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 34.083,
+    "lng": 74.797,
+    "score": 100.0,
+    "district": "Crime Srinagar",
+    "state": "Jammu & Kashmir",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 22.307,
+    "lng": 73.181,
+    "score": 99.7,
+    "district": "Doda",
+    "state": "Jammu & Kashmir",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 32.733,
+    "lng": 74.872,
+    "score": 99.0,
+    "district": "Jammu",
+    "state": "Jammu & Kashmir",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 32.733,
+    "lng": 74.872,
+    "score": 100.0,
+    "district": "Railways Jammu",
+    "state": "Jammu & Kashmir",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 34.083,
+    "lng": 74.797,
+    "score": 98.9,
+    "district": "Srinagar",
+    "state": "Jammu & Kashmir",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 23.667,
+    "lng": 85.999,
+    "score": 99.0,
+    "district": "Bokaro",
+    "state": "Jharkhand",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 23.795,
+    "lng": 86.43,
+    "score": 98.7,
+    "district": "Dhanbad",
+    "state": "Jharkhand",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 23.795,
+    "lng": 86.43,
+    "score": 99.9,
+    "district": "Dhanbad Railway",
+    "state": "Jharkhand",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 23.795,
+    "lng": 86.43,
+    "score": 99.9,
+    "district": "Dhanbad Rly.",
+    "state": "Jharkhand",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 22.805,
+    "lng": 86.203,
+    "score": 98.4,
+    "district": "Jamshedpur",
+    "state": "Jharkhand",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 22.805,
+    "lng": 86.203,
+    "score": 99.9,
+    "district": "Jamshedpur Railway",
+    "state": "Jharkhand",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 22.805,
+    "lng": 86.203,
+    "score": 99.9,
+    "district": "Jamshedpur Rly.",
+    "state": "Jharkhand",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 23.344,
+    "lng": 85.31,
+    "score": 98.0,
+    "district": "Ranchi",
+    "state": "Jharkhand",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 15.849,
+    "lng": 74.504,
+    "score": 99.2,
+    "district": "Belagavi City",
+    "state": "Karnataka",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 15.849,
+    "lng": 74.504,
+    "score": 98.4,
+    "district": "Belagavi District",
+    "state": "Karnataka",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 12.972,
+    "lng": 77.594,
+    "score": 88.1,
+    "district": "Bengaluru City",
+    "state": "Karnataka",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 12.972,
+    "lng": 77.594,
+    "score": 98.2,
+    "district": "Bengaluru District",
+    "state": "Karnataka",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 21.19,
+    "lng": 81.283,
+    "score": 98.9,
+    "district": "Chitradurga",
+    "state": "Karnataka",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 15.36,
+    "lng": 75.124,
+    "score": 99.6,
+    "district": "Dharwad",
+    "state": "Karnataka",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 12.864,
+    "lng": 74.843,
+    "score": 99.2,
+    "district": "Mangaluru City",
+    "state": "Karnataka",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 12.295,
+    "lng": 76.64,
+    "score": 99.0,
+    "district": "Mysore Commr.",
+    "state": "Karnataka",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 12.295,
+    "lng": 76.64,
+    "score": 98.8,
+    "district": "Mysore Rural",
+    "state": "Karnataka",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 12.295,
+    "lng": 76.64,
+    "score": 99.2,
+    "district": "Mysuru City",
+    "state": "Karnataka",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 12.295,
+    "lng": 76.64,
+    "score": 98.8,
+    "district": "Mysuru District",
+    "state": "Karnataka",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 10.0,
+    "lng": 76.304,
+    "score": 97.0,
+    "district": "Ernakulam",
+    "state": "Kerala",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 10.0,
+    "lng": 76.304,
+    "score": 98.6,
+    "district": "Ernakulam Commr.",
+    "state": "Kerala",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 10.0,
+    "lng": 76.304,
+    "score": 98.2,
+    "district": "Ernakulam Rural",
+    "state": "Kerala",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 11.258,
+    "lng": 75.78,
+    "score": 97.7,
+    "district": "Kozhikode",
+    "state": "Kerala",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 11.258,
+    "lng": 75.78,
+    "score": 98.9,
+    "district": "Kozhikode Commr.",
+    "state": "Kerala",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 11.258,
+    "lng": 75.78,
+    "score": 98.4,
+    "district": "Kozhikode Rural",
+    "state": "Kerala",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 10.527,
+    "lng": 76.214,
+    "score": 97.6,
+    "district": "Thrissur",
+    "state": "Kerala",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 10.527,
+    "lng": 76.214,
+    "score": 99.0,
+    "district": "Thrissur Commr.",
+    "state": "Kerala",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 10.527,
+    "lng": 76.214,
+    "score": 98.1,
+    "district": "Thrissur Rural",
+    "state": "Kerala",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 18.438,
+    "lng": 79.129,
+    "score": 99.6,
+    "district": "Agar",
+    "state": "Madhya Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 23.259,
+    "lng": 77.412,
+    "score": 96.1,
+    "district": "Bhopal",
+    "state": "Madhya Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 23.259,
+    "lng": 77.412,
+    "score": 99.1,
+    "district": "Bhopal Railway",
+    "state": "Madhya Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 23.259,
+    "lng": 77.412,
+    "score": 99.3,
+    "district": "Bhopal Rly.",
+    "state": "Madhya Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 15.36,
+    "lng": 75.124,
+    "score": 98.4,
+    "district": "Dhar",
+    "state": "Madhya Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 26.218,
+    "lng": 78.182,
+    "score": 96.7,
+    "district": "Gwalior",
+    "state": "Madhya Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 22.719,
+    "lng": 75.857,
+    "score": 93.9,
+    "district": "Indore",
+    "state": "Madhya Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 22.719,
+    "lng": 75.857,
+    "score": 99.8,
+    "district": "Indore Railway",
+    "state": "Madhya Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 22.719,
+    "lng": 75.857,
+    "score": 99.8,
+    "district": "Indore Rly.",
+    "state": "Madhya Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 23.181,
+    "lng": 79.987,
+    "score": 96.5,
+    "district": "Jabalpur",
+    "state": "Madhya Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 23.181,
+    "lng": 79.987,
+    "score": 99.5,
+    "district": "Jabalpur Railway",
+    "state": "Madhya Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 23.181,
+    "lng": 79.987,
+    "score": 99.7,
+    "district": "Jabalpur Rly.",
+    "state": "Madhya Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 19.877,
+    "lng": 75.343,
+    "score": 98.5,
+    "district": "Aurangabad Commr.",
+    "state": "Maharashtra",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 19.877,
+    "lng": 75.343,
+    "score": 98.5,
+    "district": "Aurangabad Rural",
+    "state": "Maharashtra",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 19.076,
+    "lng": 72.878,
+    "score": 88.0,
+    "district": "Mumbai",
+    "state": "Maharashtra",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 19.076,
+    "lng": 72.878,
+    "score": 86.0,
+    "district": "Mumbai Commr.",
+    "state": "Maharashtra",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 19.076,
+    "lng": 72.878,
+    "score": 98.5,
+    "district": "Mumbai Railway",
+    "state": "Maharashtra",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 19.076,
+    "lng": 72.878,
+    "score": 98.8,
+    "district": "Mumbai Rly.",
+    "state": "Maharashtra",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 21.145,
+    "lng": 79.088,
+    "score": 96.4,
+    "district": "Nagpur Commr.",
+    "state": "Maharashtra",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 21.145,
+    "lng": 79.088,
+    "score": 99.2,
+    "district": "Nagpur Railway",
+    "state": "Maharashtra",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 21.145,
+    "lng": 79.088,
+    "score": 99.4,
+    "district": "Nagpur Rly.",
+    "state": "Maharashtra",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 21.145,
+    "lng": 79.088,
+    "score": 98.2,
+    "district": "Nagpur Rural",
+    "state": "Maharashtra",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 19.076,
+    "lng": 72.878,
+    "score": 97.8,
+    "district": "Navi Mumbai",
+    "state": "Maharashtra",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 18.52,
+    "lng": 73.856,
+    "score": 94.3,
+    "district": "Pune Commr.",
+    "state": "Maharashtra",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 18.52,
+    "lng": 73.856,
+    "score": 99.7,
+    "district": "Pune Railway",
+    "state": "Maharashtra",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 18.52,
+    "lng": 73.856,
+    "score": 99.8,
+    "district": "Pune Rly.",
+    "state": "Maharashtra",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 18.52,
+    "lng": 73.856,
+    "score": 96.7,
+    "district": "Pune Rural",
+    "state": "Maharashtra",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 21.19,
+    "lng": 81.283,
+    "score": 99.7,
+    "district": "Sindhudurg",
+    "state": "Maharashtra",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 19.218,
+    "lng": 72.978,
+    "score": 95.4,
+    "district": "Thane Commr.",
+    "state": "Maharashtra",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 19.218,
+    "lng": 72.978,
+    "score": 97.3,
+    "district": "Thane Rural",
+    "state": "Maharashtra",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 24.817,
+    "lng": 93.937,
+    "score": 99.7,
+    "district": "Imphal East",
+    "state": "Manipur",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 24.817,
+    "lng": 93.937,
+    "score": 99.3,
+    "district": "Imphal West",
+    "state": "Manipur",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 24.817,
+    "lng": 93.937,
+    "score": 99.8,
+    "district": "Imphal(East)",
+    "state": "Manipur",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 24.817,
+    "lng": 93.937,
+    "score": 99.6,
+    "district": "Imphal(West)",
+    "state": "Manipur",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 23.727,
+    "lng": 92.718,
+    "score": 99.5,
+    "district": "Aizawl",
+    "state": "Mizoram",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 20.462,
+    "lng": 85.883,
+    "score": 98.8,
+    "district": "Cuttack",
+    "state": "Odisha",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 20.462,
+    "lng": 85.883,
+    "score": 99.8,
+    "district": "Srp (Cuttack)",
+    "state": "Odisha",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 20.462,
+    "lng": 85.883,
+    "score": 99.7,
+    "district": "Srp(Cuttack)",
+    "state": "Odisha",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 31.634,
+    "lng": 74.872,
+    "score": 99.3,
+    "district": "Amritsar",
+    "state": "Punjab",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 31.634,
+    "lng": 74.872,
+    "score": 99.5,
+    "district": "Amritsar Rural",
+    "state": "Punjab",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 31.634,
+    "lng": 74.872,
+    "score": 99.2,
+    "district": "Cp Amritsar",
+    "state": "Punjab",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 31.326,
+    "lng": 75.576,
+    "score": 99.2,
+    "district": "Cp Jalandhar",
+    "state": "Punjab",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 30.901,
+    "lng": 75.857,
+    "score": 98.6,
+    "district": "Cp Ludhiana",
+    "state": "Punjab",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 27.177,
+    "lng": 78.008,
+    "score": 99.7,
+    "district": "Jagraon",
+    "state": "Punjab",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 31.326,
+    "lng": 75.576,
+    "score": 98.6,
+    "district": "Jalandhar",
+    "state": "Punjab",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 31.326,
+    "lng": 75.576,
+    "score": 99.3,
+    "district": "Jalandhar Rural",
+    "state": "Punjab",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 30.901,
+    "lng": 75.857,
+    "score": 98.6,
+    "district": "Ludhiana",
+    "state": "Punjab",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 30.901,
+    "lng": 75.857,
+    "score": 99.7,
+    "district": "Ludhiana Rural",
+    "state": "Punjab",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 26.452,
+    "lng": 74.638,
+    "score": 97.8,
+    "district": "Ajmer",
+    "state": "Rajasthan",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 26.452,
+    "lng": 74.638,
+    "score": 99.8,
+    "district": "G.R.P. Ajmer",
+    "state": "Rajasthan",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 26.294,
+    "lng": 73.016,
+    "score": 99.9,
+    "district": "G.R.P. Jodhpur",
+    "state": "Rajasthan",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 26.452,
+    "lng": 74.638,
+    "score": 99.5,
+    "district": "G.R.P.Ajmer",
+    "state": "Rajasthan",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 26.294,
+    "lng": 73.016,
+    "score": 99.9,
+    "district": "G.R.P.Jodhpur",
+    "state": "Rajasthan",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 26.912,
+    "lng": 75.787,
+    "score": 93.6,
+    "district": "Jaipur",
+    "state": "Rajasthan",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 26.912,
+    "lng": 75.787,
+    "score": 97.0,
+    "district": "Jaipur East",
+    "state": "Rajasthan",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 26.912,
+    "lng": 75.787,
+    "score": 98.6,
+    "district": "Jaipur North",
+    "state": "Rajasthan",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 26.912,
+    "lng": 75.787,
+    "score": 97.9,
+    "district": "Jaipur Rural",
+    "state": "Rajasthan",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 26.912,
+    "lng": 75.787,
+    "score": 98.0,
+    "district": "Jaipur South",
+    "state": "Rajasthan",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 26.912,
+    "lng": 75.787,
+    "score": 97.8,
+    "district": "Jaipur West",
+    "state": "Rajasthan",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 26.294,
+    "lng": 73.016,
+    "score": 97.3,
+    "district": "Jodhpur",
+    "state": "Rajasthan",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 26.294,
+    "lng": 73.016,
+    "score": 98.4,
+    "district": "Jodhpur City",
+    "state": "Rajasthan",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 26.294,
+    "lng": 73.016,
+    "score": 99.0,
+    "district": "Jodhpur East",
+    "state": "Rajasthan",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 26.294,
+    "lng": 73.016,
+    "score": 99.0,
+    "district": "Jodhpur Rural",
+    "state": "Rajasthan",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 26.294,
+    "lng": 73.016,
+    "score": 98.9,
+    "district": "Jodhpur West",
+    "state": "Rajasthan",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 25.18,
+    "lng": 75.839,
+    "score": 97.4,
+    "district": "Kota",
+    "state": "Rajasthan",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 25.18,
+    "lng": 75.839,
+    "score": 98.4,
+    "district": "Kota City",
+    "state": "Rajasthan",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 25.18,
+    "lng": 75.839,
+    "score": 99.2,
+    "district": "Kota Rural",
+    "state": "Rajasthan",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 17.0,
+    "lng": 82.0,
+    "score": 99.9,
+    "district": "East",
+    "state": "Sikkim",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 28.7,
+    "lng": 77.1,
+    "score": 100.0,
+    "district": "North",
+    "state": "Sikkim",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 28.5,
+    "lng": 77.2,
+    "score": 99.9,
+    "district": "South",
+    "state": "Sikkim",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 16.917,
+    "lng": 81.333,
+    "score": 100.0,
+    "district": "West",
+    "state": "Sikkim",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 13.083,
+    "lng": 80.27,
+    "score": 95.8,
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 13.083,
+    "lng": 80.27,
+    "score": 99.8,
+    "district": "Chennai Rly.",
+    "state": "Tamil Nadu",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 13.083,
+    "lng": 80.27,
+    "score": 98.1,
+    "district": "Chennaisuburban",
+    "state": "Tamil Nadu",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 11.017,
+    "lng": 76.957,
+    "score": 99.1,
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 11.017,
+    "lng": 76.957,
+    "score": 99.3,
+    "district": "Coimbatore City",
+    "state": "Tamil Nadu",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 11.017,
+    "lng": 76.957,
+    "score": 97.4,
+    "district": "Coimbatore Rural",
+    "state": "Tamil Nadu",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 11.017,
+    "lng": 76.957,
+    "score": 98.7,
+    "district": "Coimbatore Urban",
+    "state": "Tamil Nadu",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 16.61,
+    "lng": 80.52,
+    "score": 98.8,
+    "district": "Krishnagiri",
+    "state": "Tamil Nadu",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 9.925,
+    "lng": 78.12,
+    "score": 98.2,
+    "district": "Madurai",
+    "state": "Tamil Nadu",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 9.925,
+    "lng": 78.12,
+    "score": 99.2,
+    "district": "Madurai City",
+    "state": "Tamil Nadu",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 9.925,
+    "lng": 78.12,
+    "score": 98.2,
+    "district": "Madurai Rural",
+    "state": "Tamil Nadu",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 9.925,
+    "lng": 78.12,
+    "score": 99.1,
+    "district": "Madurai Urban",
+    "state": "Tamil Nadu",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 13.083,
+    "lng": 80.27,
+    "score": 99.8,
+    "district": "Railway Chennai",
+    "state": "Tamil Nadu",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 19.664,
+    "lng": 78.532,
+    "score": 98.6,
+    "district": "Adilabad",
+    "state": "Telangana",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 17.385,
+    "lng": 78.487,
+    "score": 94.7,
+    "district": "Hyderabad City",
+    "state": "Telangana",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 18.438,
+    "lng": 79.129,
+    "score": 97.7,
+    "district": "Karimnagar",
+    "state": "Telangana",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 17.247,
+    "lng": 80.15,
+    "score": 97.9,
+    "district": "Khammam",
+    "state": "Telangana",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 18.044,
+    "lng": 78.263,
+    "score": 98.1,
+    "district": "Medak",
+    "state": "Telangana",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 17.058,
+    "lng": 79.267,
+    "score": 97.9,
+    "district": "Nalgonda",
+    "state": "Telangana",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 18.672,
+    "lng": 78.094,
+    "score": 98.2,
+    "district": "Nizamabad",
+    "state": "Telangana",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 17.36,
+    "lng": 78.488,
+    "score": 99.3,
+    "district": "Ranga Reddy",
+    "state": "Telangana",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 17.977,
+    "lng": 79.6,
+    "score": 99.0,
+    "district": "Warangal",
+    "state": "Telangana",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 17.977,
+    "lng": 79.6,
+    "score": 99.3,
+    "district": "Warangal Urban",
+    "state": "Telangana",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 28.7,
+    "lng": 77.1,
+    "score": 99.6,
+    "district": "North",
+    "state": "Tripura",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 28.5,
+    "lng": 77.2,
+    "score": 99.5,
+    "district": "South",
+    "state": "Tripura",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 16.917,
+    "lng": 81.333,
+    "score": 99.1,
+    "district": "West",
+    "state": "Tripura",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 27.177,
+    "lng": 78.008,
+    "score": 96.2,
+    "district": "Agra",
+    "state": "Uttar Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 25.435,
+    "lng": 81.847,
+    "score": 97.5,
+    "district": "Allahabad",
+    "state": "Uttar Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 17.058,
+    "lng": 79.267,
+    "score": 99.3,
+    "district": "Gonda",
+    "state": "Uttar Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 8.524,
+    "lng": 76.936,
+    "score": 99.1,
+    "district": "Hapur",
+    "state": "Uttar Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 26.449,
+    "lng": 80.331,
+    "score": 99.3,
+    "district": "Kanpur Dehat",
+    "state": "Uttar Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 26.449,
+    "lng": 80.331,
+    "score": 97.1,
+    "district": "Kanpur Nagar",
+    "state": "Uttar Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 26.846,
+    "lng": 80.946,
+    "score": 95.8,
+    "district": "Lucknow",
+    "state": "Uttar Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 28.98,
+    "lng": 77.706,
+    "score": 96.7,
+    "district": "Meerut",
+    "state": "Uttar Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 25.317,
+    "lng": 82.974,
+    "score": 98.5,
+    "district": "Varanasi",
+    "state": "Uttar Pradesh",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 30.316,
+    "lng": 78.031,
+    "score": 99.0,
+    "district": "Dehradun",
+    "state": "Uttarakhand",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 29.946,
+    "lng": 78.163,
+    "score": 98.8,
+    "district": "Haridwar",
+    "state": "Uttarakhand",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 21.19,
+    "lng": 81.283,
+    "score": 98.5,
+    "district": "Asansol-Durgapur Pc",
+    "state": "West Bengal",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 27.041,
+    "lng": 88.263,
+    "score": 99.0,
+    "district": "Darjeeling",
+    "state": "West Bengal",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 22.585,
+    "lng": 88.263,
+    "score": 98.4,
+    "district": "Howrah",
+    "state": "West Bengal",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 22.585,
+    "lng": 88.263,
+    "score": 98.8,
+    "district": "Howrah City",
+    "state": "West Bengal",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 22.585,
+    "lng": 88.263,
+    "score": 98.4,
+    "district": "Howrah G. R. P.",
+    "state": "West Bengal",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 22.585,
+    "lng": 88.263,
+    "score": 99.7,
+    "district": "Howrah G.R.P.",
+    "state": "West Bengal",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 22.585,
+    "lng": 88.263,
+    "score": 98.5,
+    "district": "Howrah Pc",
+    "state": "West Bengal",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 22.585,
+    "lng": 88.263,
+    "score": 99.8,
+    "district": "Howrah Rural",
+    "state": "West Bengal",
+    "cluster": "SAFE"
+  },
+  {
+    "lat": 22.572,
+    "lng": 88.363,
+    "score": 94.3,
+    "district": "Kolkata",
+    "state": "West Bengal",
+    "cluster": "SAFE"
+  }
+]
